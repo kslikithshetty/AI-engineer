@@ -1,1 +1,249 @@
 
+Artificial Intelligence (AI)
+│
+├── Machine Learning (ML)
+│   ├── Data preprocessing
+│   ├── Feature engineering
+│   ├── Supervised learning
+│   ├── Unsupervised learning
+│   ├── Model evaluation
+│   └── Model tuning
+│
+│   ├── Deep Learning (DL)
+│   │   ├── Neural networks
+│   │   ├── Backpropagation
+│   │   ├── Activation functions
+│   │   ├── Loss functions
+│   │   └── Optimizers
+│   │
+│   │   ├── Computer Vision
+│   │   │   ├── Image preprocessing
+│   │   │   ├── OpenCV
+│   │   │   ├── CNN
+│   │   │   ├── Transfer learning
+│   │   │   ├── Object detection
+│   │   │   └── Image segmentation
+│   │   │
+│   │   ├── Natural Language Processing
+│   │   │   ├── Text preprocessing
+│   │   │   ├── Text vectorization
+│   │   │   ├── Sequence models
+│   │   │   ├── Transformers
+│   │   │   └── Large language models
+│   │   │
+│   │   └── Speech / Audio
+│   │       ├── Audio preprocessing
+│   │       ├── Feature extraction
+│   │       ├── Speech recognition
+│   │       ├── Speech synthesis
+│   │       └── Audio classification
+│
+└── Rule-Based AI (Expert Systems)
+    ├── If–else rules
+    ├── Knowledge base
+    ├── Inference engine
+    └── Decision rules
+
+
+**********************************   TOOLS  ************************************************
+Artificial Intelligence (AI)
+│
+├── Machine Learning (ML)
+│   ├── Tools & Use
+│   │   ├── Python            → Core language for AI development
+│   │   ├── NumPy             → Numerical operations, arrays, math
+│   │   ├── Pandas            → Data cleaning, manipulation, analysis
+│   │   ├── Scikit-learn      → ML algorithms, model training & evaluation
+│   │   └── Jupyter Notebook  → Experimentation, analysis, visualization
+│
+│   ├── Deep Learning (DL)
+│   │   ├── Tools & Use
+│   │   │   ├── TensorFlow    → Build & train deep learning models
+│   │   │   ├── Keras         → High-level DL API for fast model building
+│   │   │   └── PyTorch       → Research-oriented deep learning framework
+│   │
+│   │   ├── Computer Vision
+│   │   │   ├── Tools & Use
+│   │   │   │   ├── OpenCV        → Image processing & classical CV tasks
+│   │   │   │   ├── TensorFlow    → CNN-based vision models
+│   │   │   │   ├── PyTorch       → Advanced CV & research models
+│   │   │   │   ├── YOLO          → Real-time object detection
+│   │   │   │   └── LabelImg      → Image annotation for datasets
+│   │   │
+│   │   ├── Natural Language Processing
+│   │   │   ├── Tools & Use
+│   │   │   │   ├── NLTK          → Text preprocessing & basic NLP
+│   │   │   │   ├── SpaCy         → Industrial-grade NLP pipelines
+│   │   │   │   ├── Hugging Face  → Pretrained transformers & LLMs
+│   │   │   │   ├── LangChain     → Build LLM-based applications (RAG, agents)
+│   │   │   │   └── OpenAI API    → Use GPT models in applications
+│   │   │
+│   │   └── Speech / Audio
+│   │       ├── Tools & Use
+│   │       │   ├── Librosa           → Audio analysis & feature extraction
+│   │       │   ├── SpeechRecognition → Speech-to-text systems
+│   │       │   ├── PyAudio           → Audio recording & streaming
+│   │       │   └── Kaldi             → Large-scale speech recognition
+│
+└── Rule-Based AI (Expert Systems)
+    ├── Tools & Use
+    │   ├── CLIPS     → Build rule-based expert systems
+    │   ├── Drools   → Business rule management systems
+    │   └── Prolog   → Logic-based reasoning & inference
+
+
+
+***************************** IMPORTANT TOOLS *********************************************
+Artificial Intelligence (AI)
+│
+├── Machine Learning (ML)
+│   ├── Python            → Core AI programming
+│   ├── NumPy             → Numerical computation
+│   ├── Pandas            → Data handling & analysis
+│   └── Scikit-learn      → ML model training & evaluation
+│
+│   ├── Deep Learning (DL)
+│   │   ├── TensorFlow / Keras → Build & train neural networks
+│   │   └── PyTorch           → Advanced & research models
+│   │
+│   │   ├── Computer Vision
+│   │   │   ├── OpenCV        → Image processing
+│   │   │   ├── TensorFlow / PyTorch → CNN-based vision models
+│   │   │   └── YOLO          → Object detection
+│   │   │
+│   │   ├── Natural Language Processing
+│   │   │   ├── NLTK / SpaCy  → Text preprocessing
+│   │   │   ├── Hugging Face  → Transformers & LLMs
+│   │   │   └── LangChain     → LLM applications (RAG, chatbots)
+│   │   │
+│   │   └── Speech / Audio
+│   │       ├── Librosa       → Audio feature extraction
+│   │       └── SpeechRecognition → Speech-to-text
+│
+└── Rule-Based AI (Expert Systems)
+    └── If–Else Rules / Drools → Rule-based decision systems
+
+
+
+
+
+
+
+
+
+
+
+******************************************** TOLLS USED IN WHICH FILDE ********************************************************
+
+
+
+
+
+Artificial Intelligence (AI)
+│
+├── Machine Learning (ML)
+│   ├── Data preprocessing
+│   │   ├── Pandas
+│   │   └── NumPy
+│   │
+│   ├── Feature engineering
+│   │   ├── Pandas
+│   │   └── Scikit-learn
+│   │
+│   ├── Supervised learning
+│   │   ├── Scikit-learn
+│   │   └── Python
+│   │
+│   ├── Unsupervised learning
+│   │   └── Scikit-learn
+│   │
+│   ├── Model evaluation
+│   │   ├── Scikit-learn
+│   │   └── Matplotlib
+│   │
+│   └── Model tuning
+│       └── Scikit-learn
+│
+│   ├── Deep Learning (DL)
+│   │   ├── Neural networks
+│   │   │   ├── TensorFlow
+│   │   │   └── PyTorch
+│   │   │
+│   │   ├── Backpropagation
+│   │   │   ├── TensorFlow
+│   │   │   └── PyTorch
+│   │   │
+│   │   ├── Activation functions
+│   │   │   └── TensorFlow / PyTorch
+│   │   │
+│   │   ├── Loss functions
+│   │   │   └── TensorFlow / PyTorch
+│   │   │
+│   │   └── Optimizers
+│   │       └── TensorFlow / PyTorch
+│   │
+│   │   ├── Computer Vision
+│   │   │   ├── Image preprocessing
+│   │   │   ├── OpenCV
+│   │   │   │
+│   │   │   ├── CNN
+│   │   │   │   ├── TensorFlow
+│   │   │   │   └── PyTorch
+│   │   │   │
+│   │   │   ├── Transfer learning
+│   │   │   │   ├── TensorFlow
+│   │   │   │   └── PyTorch
+│   │   │   │
+│   │   │   ├── Object detection
+│   │   │   │   └── YOLO
+│   │   │   │
+│   │   │   └── Image segmentation
+│   │   │       └── TensorFlow / PyTorch
+│   │   │
+│   │   ├── Natural Language Processing
+│   │   │   ├── Text preprocessing
+│   │   │   │   ├── NLTK
+│   │   │   │   └── SpaCy
+│   │   │   │
+│   │   │   ├── Text vectorization
+│   │   │   │   └── Scikit-learn
+│   │   │   │
+│   │   │   ├── Sequence models
+│   │   │   │   └── TensorFlow / PyTorch
+│   │   │   │
+│   │   │   ├── Transformers
+│   │   │   │   └── Hugging Face
+│   │   │   │
+│   │   │   └── Large language models
+│   │   │       ├── Hugging Face
+│   │   │       └── LangChain
+│   │   │
+│   │   └── Speech / Audio
+│   │       ├── Audio preprocessing
+│   │       │   └── Librosa
+│   │       │
+│   │       ├── Feature extraction
+│   │       │   └── Librosa
+│   │       │
+│   │       ├── Speech recognition
+│   │       │   └── SpeechRecognition
+│   │       │
+│   │       ├── Speech synthesis
+│   │       │   └── TensorFlow / PyTorch
+│   │       │
+│   │       └── Audio classification
+│   │           └── TensorFlow / PyTorch
+│
+└── Rule-Based AI (Expert Systems)
+    ├── If–else rules
+    │   └── Python
+    │
+    ├── Knowledge base
+    │   └── Python
+    │
+    ├── Inference engine
+    │   └── Drools
+    │
+    └── Decision rules
+        └── Drools
+
